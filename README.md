@@ -12,7 +12,7 @@
 
 ## 📈 the training log
 
-<img src="assets/contributions.25a3896b.svg" alt="Contribution skyline: my GitHub contributions over the last year as a 3D city of towers, one per day, with totals, best day and streaks." width="100%">
+<img src="assets/contributions.13fc627f.svg" alt="Contribution skyline: my GitHub contributions over the last year as a 3D city of towers, one per day, with totals, best day and streaks." width="100%">
 
 ## 🗺️ the course map
 
