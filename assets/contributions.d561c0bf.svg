@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title">
-<title id="title">Contribution skyline — 2308 contributions in the last year, 126 active days, best day 270 on Nov 15, longest streak 20 days, current streak 1 days</title>
+<title id="title">Contribution skyline — 2308 contributions in the last year, 127 active days, best day 270 on Nov 15, longest streak 20 days, current streak 1 days</title>
 <style>
 .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Roboto, Helvetica, Arial, sans-serif} .mono{font-family:ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace}
 .rise{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
@@ -25,13 +25,13 @@
 <rect width="900" height="46" fill="#0c1022"/><path d="M0 46H900" stroke="#232b4d"/>
 <circle cx="24" cy="23" r="5.5" fill="#ff5f57"/><circle cx="43" cy="23" r="5.5" fill="#febc2e"/><circle cx="62" cy="23" r="5.5" fill="#28c840"/>
 <text class="mono" x="450" y="27.5" font-size="12.5" fill="#a7aed0" text-anchor="middle">~/activity — git log --since=&quot;1 year ago&quot; | skyline</text>
-<text class="mono" x="878" y="27.5" font-size="11" fill="#6c7499" text-anchor="end">updated Nov 29</text><g class="rise" style="animation-delay:0.10s">
+<text class="mono" x="878" y="27.5" font-size="11" fill="#6c7499" text-anchor="end">updated Nov 30</text><g class="rise" style="animation-delay:0.10s">
 <text class="mono" x="32" y="80" font-size="10" letter-spacing="1.5" fill="#6c7499">CONTRIBUTIONS</text>
 <text class="sans" x="32" y="114" font-size="30" font-weight="800" fill="url(#statGrad)">2308</text>
 <text class="mono" x="32" y="132" font-size="10.5" fill="#a7aed0">in the last year</text></g><path d="M196.8 72V132" stroke="#232b4d"/><g class="rise" style="animation-delay:0.20s">
 <text class="mono" x="214.8" y="80" font-size="10" letter-spacing="1.5" fill="#6c7499">ACTIVE DAYS</text>
-<text class="sans" x="214.8" y="114" font-size="30" font-weight="800" fill="url(#statGrad)">126</text>
-<text class="mono" x="214.8" y="132" font-size="10.5" fill="#a7aed0">out of 365</text></g><path d="M365.6 72V132" stroke="#232b4d"/><g class="rise" style="animation-delay:0.30s">
+<text class="sans" x="214.8" y="114" font-size="30" font-weight="800" fill="url(#statGrad)">127</text>
+<text class="mono" x="214.8" y="132" font-size="10.5" fill="#a7aed0">out of 366</text></g><path d="M365.6 72V132" stroke="#232b4d"/><g class="rise" style="animation-delay:0.30s">
 <text class="mono" x="383.6" y="80" font-size="10" letter-spacing="1.5" fill="#6c7499">BEST DAY</text>
 <text class="sans" x="383.6" y="114" font-size="30" font-weight="800" fill="url(#statGrad)">270</text>
 <text class="mono" x="383.6" y="132" font-size="10.5" fill="#a7aed0">on Nov 15</text></g><path d="M534.4 72V132" stroke="#232b4d"/><g class="rise" style="animation-delay:0.40s">
@@ -172,7 +172,11 @@
 <rect x="820.6" y="284.4" width="11.6" height="23.6" fill="url(#skyFront)"/>
 <polygon points="832.2,308 837.2,303 837.2,279.4 832.2,284.4" fill="url(#skySide)"/>
 <polygon points="820.6,284.4 832.2,284.4 837.2,279.4 825.6,279.4" fill="url(#skyTop)"/>
-<polygon class="flash" points="820.6,284.4 832.2,284.4 837.2,279.4 825.6,279.4" fill="#fff" opacity="0" style="animation-delay:7.86s"/></g><polygon points="69.6,314.4 81.2,314.4 86.2,309.4 74.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="84.2,314.4 95.8,314.4 100.8,309.4 89.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="98.8,314.4 110.4,314.4 115.4,309.4 103.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="113.4,314.4 125,314.4 130,309.4 118.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="128,314.4 139.6,314.4 144.6,309.4 133,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="142.6,314.4 154.2,314.4 159.2,309.4 147.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="157.2,314.4 168.8,314.4 173.8,309.4 162.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="171.8,314.4 183.4,314.4 188.4,309.4 176.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="186.4,314.4 198,314.4 203,309.4 191.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="201,314.4 212.6,314.4 217.6,309.4 206,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="215.6,314.4 227.2,314.4 232.2,309.4 220.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="230.2,314.4 241.8,314.4 246.8,309.4 235.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="244.8,314.4 256.4,314.4 261.4,309.4 249.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="259.4,314.4 271,314.4 276,309.4 264.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="274,314.4 285.6,314.4 290.6,309.4 279,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><g class="grow" style="transform-origin:288.6px 314.4px;animation-delay:0.57s">
+<polygon class="flash" points="820.6,284.4 832.2,284.4 837.2,279.4 825.6,279.4" fill="#fff" opacity="0" style="animation-delay:7.86s"/></g><g class="grow" style="transform-origin:835.2px 308px;animation-delay:1.24s">
+<rect x="835.2" y="284.4" width="11.6" height="23.6" fill="url(#skyFront)"/>
+<polygon points="846.8,308 851.8,303 851.8,279.4 846.8,284.4" fill="url(#skySide)"/>
+<polygon points="835.2,284.4 846.8,284.4 851.8,279.4 840.2,279.4" fill="url(#skyTop)"/>
+<polygon class="flash" points="835.2,284.4 846.8,284.4 851.8,279.4 840.2,279.4" fill="#fff" opacity="0" style="animation-delay:7.97s"/></g><polygon points="69.6,314.4 81.2,314.4 86.2,309.4 74.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="84.2,314.4 95.8,314.4 100.8,309.4 89.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="98.8,314.4 110.4,314.4 115.4,309.4 103.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="113.4,314.4 125,314.4 130,309.4 118.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="128,314.4 139.6,314.4 144.6,309.4 133,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="142.6,314.4 154.2,314.4 159.2,309.4 147.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="157.2,314.4 168.8,314.4 173.8,309.4 162.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="171.8,314.4 183.4,314.4 188.4,309.4 176.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="186.4,314.4 198,314.4 203,309.4 191.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="201,314.4 212.6,314.4 217.6,309.4 206,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="215.6,314.4 227.2,314.4 232.2,309.4 220.6,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="230.2,314.4 241.8,314.4 246.8,309.4 235.2,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="244.8,314.4 256.4,314.4 261.4,309.4 249.8,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="259.4,314.4 271,314.4 276,309.4 264.4,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><polygon points="274,314.4 285.6,314.4 290.6,309.4 279,309.4" fill="#151b38" stroke="#1f2648" stroke-width=".6"/><g class="grow" style="transform-origin:288.6px 314.4px;animation-delay:0.57s">
 <rect x="288.6" y="292.8" width="11.6" height="21.6" fill="url(#skyFront)"/>
 <polygon points="300.2,314.4 305.2,309.4 305.2,287.8 300.2,292.8" fill="url(#skySide)"/>
 <polygon points="288.6,292.8 300.2,292.8 305.2,287.8 293.6,287.8" fill="url(#skyTop)"/>
@@ -541,10 +545,10 @@
 <polygon points="785.6,340 790.6,335 790.6,302.3 785.6,307.3" fill="url(#skySide)"/>
 <polygon points="774,307.3 785.6,307.3 790.6,302.3 779,302.3" fill="url(#skyTop)"/>
 <polygon class="flash" points="774,307.3 785.6,307.3 790.6,302.3 779,302.3" fill="#fff" opacity="0" style="animation-delay:7.49s"/></g><g class="grow" style="transform-origin:788.6px 340px;animation-delay:1.22s">
-<rect x="788.6" y="291.9" width="11.6" height="48.1" fill="url(#skyFront)"/>
-<polygon points="800.2,340 805.2,335 805.2,286.9 800.2,291.9" fill="url(#skySide)"/>
-<polygon points="788.6,291.9 800.2,291.9 805.2,286.9 793.6,286.9" fill="url(#skyTop)"/>
-<polygon class="flash" points="788.6,291.9 800.2,291.9 805.2,286.9 793.6,286.9" fill="#fff" opacity="0" style="animation-delay:7.61s"/></g><rect x="-26" y="173.6" width="60" height="174.4" fill="url(#scan)" opacity="0">
+<rect x="788.6" y="297.8" width="11.6" height="42.2" fill="url(#skyFront)"/>
+<polygon points="800.2,340 805.2,335 805.2,292.8 800.2,297.8" fill="url(#skySide)"/>
+<polygon points="788.6,297.8 800.2,297.8 805.2,292.8 793.6,292.8" fill="url(#skyTop)"/>
+<polygon class="flash" points="788.6,297.8 800.2,297.8 805.2,292.8 793.6,292.8" fill="#fff" opacity="0" style="animation-delay:7.61s"/></g><rect x="-26" y="173.6" width="60" height="174.4" fill="url(#scan)" opacity="0">
 <animate attributeName="x" values="-26;868.1999999999999" dur="7s" begin="1.4s" repeatCount="indefinite"/>
 <set attributeName="opacity" to="1" begin="1.4s"/></rect><path d="M820.7 175.1V161.1" stroke="#f472b6" stroke-opacity=".7"/>
 <circle class="pulse" cx="820.7" cy="179.1" r="3" fill="#f472b6"/>
