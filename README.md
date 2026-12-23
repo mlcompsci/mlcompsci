@@ -1,9 +1,9 @@
 <!-- panel:cover -->
 <p><picture>
-  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)" srcset="assets/cover-narrow.2b76a608.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.0489e858.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.77c4f23a.svg">
-  <img src="assets/cover-light.77c4f23a.svg" alt="Mohan Li, AI / ML engineer, CS @ UofT. “I train models, then build the systems that put them in people’s hands.” That’s a dependency parse. In CSC485 I train neural networks to draw them." width="100%">
+  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)" srcset="assets/cover-narrow.980ad8e0.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.a707978b.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.5dad99f0.svg">
+  <img src="assets/cover-light.5dad99f0.svg" alt="Mohan Li, AI / ML engineer, CS @ UofT. “I train models, then build the systems that put them in people’s hands.” That’s a dependency parse. In CSC485 I train neural networks to draw them." width="100%">
 </picture></p>
 <!-- /panel -->
 

@@ -37,7 +37,10 @@ function buildOrder(arcs, root) {
   return out;
 }
 
+// The tree is pencilled in from the first frame, then inked arc by arc, so the cover
+// is complete even if nothing animates.
 const CSS = `
+.pencil{opacity:.22}
 .arc{stroke-dasharray:1;animation:draw .5s cubic-bezier(.4,0,.2,1) both}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .pop{animation:pop .25s ease-out both}
@@ -78,6 +81,11 @@ ${lettering(nameX, nameTop + capH('display', size), P.name, size)}
 ${text(pad, rh / 2 + capH('display', role.size) / 2, P.cover.role, { size: role.size, font: 'display', fill: 'spot' })}${text(pad * 1.8 + rw, rh / 2 + capH('bold', role.size * 0.8) / 2, P.cover.school, { size: role.size * 0.8, font: 'bold', fill: 'w' })}</g>`,
   };
 }
+
+// One arc: the pencil line, then the ink that draws over it at time t.
+const inked = (line, head, width, t) => `<g class="pencil"><path class="n s-ink" stroke-width="${width}" d="${line}"/><path class="f-ink" d="${head}"/></g>
+<path class="n s-ink arc" pathLength="1" style="animation-delay:${t.toFixed(2)}s" stroke-width="${width}" d="${line}"/>
+<path class="f-ink pop" style="animation-delay:${(t + 0.35).toFixed(2)}s" d="${head}"/>`;
 
 // Where each arc leaves its head: arrows land on a word's centre, so departures
 // step outward from it, nested arcs furthest out.
@@ -129,9 +137,9 @@ export function cover(P, mode) {
     const hx = pos[a.head].cx + leave.get(a), dx = pos[a.dep].cx, y = top - rise(a.level);
     const s = Math.sign(dx - hx), r = Math.min(15, Math.abs(dx - hx) / 2);
     const t = T0 + n * STEP, mid = (hx + dx) / 2, lw = textW(a.label, 11.5, 'bold');
-    body.push(`<path class="n s-ink arc" pathLength="1" style="animation-delay:${t.toFixed(2)}s" stroke-width="2.4" d="M${r1(hx)} ${r1(top)}V${r1(y + r)}Q${r1(hx)} ${r1(y)} ${r1(hx + s * r)} ${r1(y)}H${r1(dx - s * r)}Q${r1(dx)} ${r1(y)} ${r1(dx)} ${r1(y + r)}V${r1(top - 5)}"/>
-<path class="f-ink pop" style="animation-delay:${(t + 0.35).toFixed(2)}s" d="M${r1(dx - 5)} ${r1(top - 8)}h10L${r1(dx)} ${r1(top + 1)}Z"/>`);
-    labels += `<g class="pop" style="animation-delay:${(t + 0.3).toFixed(2)}s"><rect class="f-paper" x="${r1(mid - lw / 2 - 3)}" y="${r1(y - 7)}" width="${r1(lw + 6)}" height="14"/>${text(mid, y + 4, a.label, { size: 11.5, font: 'bold', anchor: 'middle' })}</g>`;
+    const line = `M${r1(hx)} ${r1(top)}V${r1(y + r)}Q${r1(hx)} ${r1(y)} ${r1(hx + s * r)} ${r1(y)}H${r1(dx - s * r)}Q${r1(dx)} ${r1(y)} ${r1(dx)} ${r1(y + r)}V${r1(top - 5)}`;
+    body.push(inked(line, `M${r1(dx - 5)} ${r1(top - 8)}h10L${r1(dx)} ${r1(top + 1)}Z`, 2.4, t));
+    labels += `<g><rect class="f-paper" x="${r1(mid - lw / 2 - 3)}" y="${r1(y - 7)}" width="${r1(lw + 6)}" height="14"/>${text(mid, y + 4, a.label, { size: 11.5, font: 'bold', anchor: 'middle' })}</g>`;
   });
   body.push(labels, text(x0, 452, P.cover.note, { size: 14.5, fill: 'soft' }));
 
@@ -166,9 +174,9 @@ export function coverNarrow(P, mode) {
     const hy = cy[a.head] + leave.get(a), dy = cy[a.dep], x = column(a.level);
     const s = Math.sign(dy - hy), r = Math.min(13, Math.abs(dy - hy) / 2), t = T0 + n * STEP;
     const mid = (hy + dy) / 2, lw = textW(a.label, 12.5, 'bold');
-    body.push(`<path class="n s-ink arc" pathLength="1" style="animation-delay:${t.toFixed(2)}s" stroke-width="2.2" d="M${left} ${r1(hy)}H${x - r}Q${x} ${r1(hy)} ${x} ${r1(hy + s * r)}V${r1(dy - s * r)}Q${x} ${r1(dy)} ${x - r} ${r1(dy)}H${left + 6}"/>
-<path class="f-ink pop" style="animation-delay:${(t + 0.35).toFixed(2)}s" d="M${left + 9} ${r1(dy - 5)}v10L${left} ${r1(dy)}Z"/>`);
-    labels += `<g class="pop" style="animation-delay:${(t + 0.3).toFixed(2)}s"><rect class="f-paper" x="${r1(x - lw / 2 - 2)}" y="${r1(mid - 8)}" width="${r1(lw + 4)}" height="16"/>${text(x, mid + 4.5, a.label, { size: 12.5, font: 'bold', anchor: 'middle' })}</g>`;
+    const line = `M${left} ${r1(hy)}H${x - r}Q${x} ${r1(hy)} ${x} ${r1(hy + s * r)}V${r1(dy - s * r)}Q${x} ${r1(dy)} ${x - r} ${r1(dy)}H${left + 6}`;
+    body.push(inked(line, `M${left + 9} ${r1(dy - 5)}v10L${left} ${r1(dy)}Z`, 2.2, t));
+    labels += `<g><rect class="f-paper" x="${r1(x - lw / 2 - 2)}" y="${r1(mid - 8)}" width="${r1(lw + 4)}" height="16"/>${text(x, mid + 4.5, a.label, { size: 12.5, font: 'bold', anchor: 'middle' })}</g>`;
   });
   body.push(labels, paragraph(20, H - 20 - (note.length - 1) * 20, note, 20, { size: 14.5, fill: 'soft' }));
   return panel({ w: W, h: H, mode, title: alt(P), fonts: ['display', 'bold', 'body'], css: CSS, defs: area.defs, body: body.join('\n') });
