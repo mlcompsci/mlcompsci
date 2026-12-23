@@ -1,26 +1,57 @@
 {
   "name": "Mohan Li",
   "handle": "mlcompsci",
-  "hero": {
-    "role": "AI / ML ENGINEER",
+
+  "cover": {
+    "role": "AI / ML engineer",
     "school": "CS @ UofT",
-    "phrases": [
-      "training models that actually ship",
-      "deep learning · NLP · LLM agents",
-      "from gradients to gRPC: model → prod",
-      "currently: neural dependency parsing"
-    ],
-    "tags": ["deep learning", "NLP", "LLM agents", "inference infra"],
-    "network": { "inputs": ["data", "math", "code"], "outputs": ["models", "shipped"] }
+    "note": "That’s a dependency parse. In CSC485 I train neural networks to draw them.",
+    "parse": {
+      "tokens": ["I", "train", "models,", "then", "build", "the", "systems", "that", "put", "them", "in", "people", "’s", "hands."],
+      "root": "train",
+      "mark": ["train", "build"],
+      "arcs": [
+        ["train", "nsubj", "I"],
+        ["train", "obj", "models"],
+        ["train", "conj", "build"],
+        ["build", "advmod", "then"],
+        ["build", "obj", "systems"],
+        ["systems", "det", "the"],
+        ["systems", "acl:relcl", "put"],
+        ["put", "nsubj", "that"],
+        ["put", "obj", "them"],
+        ["put", "obl", "hands"],
+        ["hands", "case", "in"],
+        ["hands", "nmod:poss", "people"],
+        ["people", "case", "’s"]
+      ]
+    }
   },
+
+  "projects": [
+    {
+      "id": "cortexc",
+      "title": "CortexC",
+      "role": "CSC495 research",
+      "desc": "C interpreter that makes memory visible: step through code and watch the stack, heap and pointers change, even backwards.",
+      "tech": ["TypeScript", "interpreters", "C"]
+    },
+    {
+      "id": "produce",
+      "title": "Produce Identifier",
+      "repo": "mlcompsci/FruitVegetablePredictor",
+      "desc": "Image classifier that fetches its own data, fine-tunes MobileNetV3 and serves predictions over FastAPI.",
+      "tech": ["PyTorch", "MobileNetV3", "FastAPI"]
+    }
+  ],
 
   "terms": ["Fall 2024", "Fall 2025", "Winter 2026", "Fall 2026"],
   "current_term": "Fall 2026",
   "tracks": [
-    { "id": "ml", "name": "ML / AI", "color": "#a78bfa" },
-    { "id": "math", "name": "Math & Stats", "color": "#34d399" },
-    { "id": "algorithms", "name": "Algorithms", "color": "#38bdf8" },
-    { "id": "systems", "name": "Systems", "color": "#fbbf24" }
+    { "id": "ml", "name": "ML / AI", "line": "solid" },
+    { "id": "math", "name": "Math & Stats", "line": "rail" },
+    { "id": "algorithms", "name": "Algorithms", "line": "hollow" },
+    { "id": "systems", "name": "Systems", "line": "ticks" }
   ],
   "courses": [
     { "code": "CSC311", "name": "Intro to Machine Learning", "term": "Fall 2025", "track": "ml", "built": "NN + naive Bayes clf", "leads_to": ["CSC413"] },
@@ -33,28 +64,9 @@
     { "code": "CSC209", "name": "Systems Programming", "term": "Winter 2026", "track": "systems", "built": "fork()+pipe() workers" }
   ],
 
-  "projects": [
-    {
-      "id": "produce", "section": "ml", "art": "classifier", "color": "#34d399",
-      "title": "Produce Identifier", "tag": "COMPUTER VISION",
-      "desc": "Image classifier that fetches its own data, fine-tunes MobileNetV3 and serves predictions over FastAPI.",
-      "tech": ["PyTorch", "MobileNetV3", "FastAPI"],
-      "repo": "mlcompsci/FruitVegetablePredictor", "role": "my repo"
-    },
-    {
-      "id": "cortexc", "section": "systems", "art": "memory", "color": "#fbbf24",
-      "title": "CortexC", "tag": "CSC495 · C MEMORY VISUALIZER",
-      "desc": "C interpreter that makes memory visible: step through code and watch the stack, heap and pointers change, even backwards.",
-      "tech": ["TypeScript", "interpreters", "C"],
-      "role": "CSC495 research"
-    }
-  ],
-
   "stack": [
-    { "label": "ml / ai", "color": "#a78bfa", "items": ["PyTorch", "Hugging Face", "scikit-learn", "XGBoost", "SHAP", "ONNX Runtime", "NumPy"] },
-    { "label": "languages", "color": "#38bdf8", "items": ["Python", "TypeScript", "C", "Go", "Java", "MIPS"] },
-    { "label": "ship it", "color": "#fbbf24", "items": ["FastAPI", "gRPC", "Docker", "PostgreSQL", "Next.js", "React"] }
-  ],
-
-  "footer": { "label": "visiting mlcompsci", "sections": 7, "message": "thanks for stopping by ✦" }
+    { "label": "ML / AI", "items": ["PyTorch", "Hugging Face", "scikit-learn", "XGBoost", "SHAP", "ONNX Runtime", "NumPy"] },
+    { "label": "Languages", "items": ["Python", "TypeScript", "C", "Go", "Java", "MIPS"] },
+    { "label": "Ship it", "items": ["FastAPI", "gRPC", "Docker", "PostgreSQL", "Next.js", "React"] }
+  ]
 }

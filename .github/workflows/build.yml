@@ -1,11 +1,11 @@
-name: Render profile SVGs
+name: Draw the page
 
 on:
   push:
     branches: [main]
     paths: ['data/**', 'scripts/**']
   schedule:
-    - cron: '17 6 * * *'  # daily, so the contribution skyline stays current
+    - cron: '17 6 * * *'  # daily, so the skyline stays current
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: node scripts/build.mjs
-      - name: Commit re-rendered assets
+      - name: Commit the redrawn page
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

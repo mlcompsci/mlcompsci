@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Snapshots the last year of the contribution calendar into data/contributions.json,
-// which build.mjs turns into assets/contributions.svg.
+// which scripts/panels/skyline.mjs draws as a city.
 // Usage: GITHUB_TOKEN=... node scripts/fetch-contributions.mjs   (no dependencies, Node 18+)
 // Private contributions are counted only because the profile setting
 // "Include private contributions on my profile" is on.
