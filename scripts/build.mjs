@@ -2,7 +2,7 @@
 // Draws every panel in assets/ from data/ and points README.md at them.
 // Usage: node scripts/build.mjs   (no dependencies, Node 18+)
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cover from './panels/cover.mjs';
@@ -23,12 +23,16 @@ const PANELS = { cover, cortexc, produce, map, skyline, stack };
 const NARROW = '(max-width: 640px), (min-width: 768px) and (max-width: 940px)';
 
 // GitHub caches README images by URL, so each file name carries a hash of its content.
-const ASSETS = join(ROOT, 'assets');
-rmSync(ASSETS, { recursive: true, force: true });
+// It also caches the rendered profile page, which goes on asking for the previous files
+// for a while. Replaced files are therefore kept for a few days, listed in retired.json
+// with the date they were replaced; deleting them at once shows visitors broken images.
+const ASSETS = join(ROOT, 'assets'), RETIRED = join(ASSETS, 'retired.json'), KEEP_DAYS = 2;
 mkdirSync(ASSETS, { recursive: true });
+const current = new Set();
 function write(name, svg) {
   const file = `${name}.${createHash('sha1').update(svg).digest('hex').slice(0, 8)}.svg`;
   writeFileSync(join(ASSETS, file), svg);
+  current.add(file);
   console.log(`✓ assets/${file} (${Math.round(svg.length / 1024)} KB)`);
   return `assets/${file}`;
 }
@@ -59,4 +63,14 @@ for (const [id, panel] of Object.entries(PANELS)) {
   readme = readme.replace(slot, (_, open, close) => open + html + close);
 }
 writeFileSync(readmeFile, readme);
-console.log(`✓ README.md (${readdirSync(ASSETS).length} images)`);
+
+const before = existsSync(RETIRED) ? JSON.parse(readFileSync(RETIRED, 'utf8')) : {};
+const retired = {};
+for (const file of readdirSync(ASSETS).sort()) {
+  if (!file.endsWith('.svg') || current.has(file)) continue;
+  const since = before[file] ?? D.fetched;
+  if ((Date.parse(D.fetched) - Date.parse(since)) / 864e5 > KEEP_DAYS) rmSync(join(ASSETS, file));
+  else retired[file] = since;
+}
+writeFileSync(RETIRED, `${JSON.stringify(retired, null, 2)}\n`);
+console.log(`✓ README.md (${current.size} images, ${Object.keys(retired).length} retired ones kept)`);
