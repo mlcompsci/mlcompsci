@@ -39,10 +39,10 @@ On the side I work on model serving, inference routing and LLM agents.
 
 <!-- panel:skyline -->
 <p><picture>
-  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)" srcset="assets/skyline-narrow.6607b18d.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.dc634fda.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.ae34b143.svg">
-  <img src="assets/skyline-light.ae34b143.svg" alt="One year as a city skyline, one building per day: 3,529 contributions, 147 active days, longest streak 20 days, best day 384 on Dec 19." width="100%">
+  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 940px)" srcset="assets/skyline-narrow.ca3a8135.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.1e34101f.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/skyline-light.6b614d90.svg">
+  <img src="assets/skyline-light.6b614d90.svg" alt="One year as a city skyline, one building per day: 3,531 contributions, 148 active days, longest streak 20 days, best day 384 on Dec 19." width="100%">
 </picture></p>
 <!-- /panel -->
 
